@@ -468,7 +468,6 @@ a{color:#e8e4dc}a:hover{color:#ffffff}
 <tr style="border-bottom: 1px solid #2e2d33"><th scope="row" style="text-align: left; padding: 16px 24px 16px 0; color: #bdb8ae; font-weight: 500"><span data-i18n="thPlayers">プレイ人数</span></th><td style="padding: 16px 0"><span data-i18n="tdPlayers">1人</span></td></tr>
 <tr style="border-bottom: 1px solid #2e2d33"><th scope="row" style="text-align: left; padding: 16px 24px 16px 0; color: #bdb8ae; font-weight: 500"><span data-i18n="thLang">対応言語</span></th><td style="padding: 16px 0"><span data-i18n="tdLang">表示言語：日本語／英語</span></td></tr>
 <tr style="border-bottom: 1px solid #2e2d33"><th scope="row" style="text-align: left; padding: 16px 24px 16px 0; color: #bdb8ae; font-weight: 500"><span data-i18n="thPrice">価格</span></th><td style="padding: 16px 0"><span data-i18n="tdPrice">未定</span></td></tr>
-<tr style="border-bottom: 1px solid #2e2d33"><th scope="row" style="text-align: left; padding: 16px 24px 16px 0; color: #bdb8ae; font-weight: 500"><span data-i18n="thRating">レーティング</span></th><td style="padding: 16px 0"><span data-i18n="tdRating">CERO：[区分]</span></td></tr>
 <tr style="border-bottom: 1px solid #2e2d33"><th scope="row" style="text-align: left; padding: 16px 24px 16px 0; color: #bdb8ae; font-weight: 500"><span data-i18n="thDev">開発・運営・販売</span></th><td style="padding: 16px 0"><span data-i18n="tdDev">株式会社アイロリ・エンタテインメント</span></td></tr>
 </tbody>
 </table>
@@ -618,7 +617,7 @@ a{color:#e8e4dc}a:hover{color:#ffffff}
     soundOn = !soundOn;
     var v = document.querySelector('.hvid');
     if (v) { v.muted = !soundOn; if (soundOn) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } }
-    $('sndOn').hidden = !soundOn; $('sndOff').hidden = soundOn;
+    $('sndOn').toggleAttribute('hidden', !soundOn); $('sndOff').toggleAttribute('hidden', soundOn);
     $('sndbtn').setAttribute('aria-pressed', soundOn);
     updateSoundLabel();
   });
