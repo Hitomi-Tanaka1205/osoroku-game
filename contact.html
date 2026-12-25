@@ -1,6 +1,14 @@
 <!doctype html>
 <html lang="ja">
 <head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-T0H24C9NNK"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-T0H24C9NNK');
+</script>
 <meta charset="utf-8">
 <title>お問い合わせ｜怖録 公式サイト</title>
 <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -15,14 +23,18 @@ a{color:#e8e4dc}a:hover{color:#ff4a3d}
 .rough{border:7px solid transparent;border-image:url(assets/frame_light.svg) 18 round;background-clip:padding-box}
 .fl{font-size:14px;color:#cfcac0;text-decoration:none;padding:10px 0;display:inline-block}
 .fl:hover{color:#ff4a3d}
-@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0.15}}
-@keyframes head{0%{left:0%}100%{left:100%}}
-@keyframes fill{0%{width:0%}100%{width:100%}}
-.blink{animation:blink 1.2s steps(1) infinite}
-.track{position:relative;height:14px;background:repeating-linear-gradient(90deg,#1c1c1f 0 22px,#232327 22px 24px);border:1px solid #3a3940}
-.done{position:absolute;left:0;top:0;bottom:0;background:rgba(200,38,30,0.55);animation:fill 9s linear infinite}
-.ph{position:absolute;top:-8px;bottom:-8px;width:2px;background:#ff4a3d;box-shadow:0 0 8px #ff4a3d;animation:head 9s linear infinite}
-@media (prefers-reduced-motion: reduce){.blink,.done,.ph{animation:none}.done{width:38%}.ph{left:38%}}
+.pp{font-size:15px;line-height:2;color:#d8d3ca}
+.pp p{margin:0 0 14px}
+.pp h2{margin:40px 0 12px;padding-left:14px;border-left:3px solid #c8261e;font-size:19px;font-weight:800;letter-spacing:0.06em;color:#e8e4dc;line-height:1.6}
+.pp ul{margin:0 0 14px;padding-left:1.4em}
+.pp li{margin:0 0 6px}
+.pp a{color:#e8e4dc;text-decoration:underline;text-underline-offset:3px}
+.pp a:hover{color:#ff4a3d}
+.pp .ppdate{margin:40px 0 0;text-align:right;font-size:14px;color:#9a958c}
+.cmail{margin:28px 0 8px;padding:24px;border:1px solid #3a3940;background:rgba(200,38,30,0.08);text-align:center}
+.cml{margin:0 0 4px!important;font-size:14px;color:#bdb8ae}
+.cma{margin:0!important;font-family:'Special Elite','Courier New',monospace;font-size:clamp(18px,3vw,24px);letter-spacing:0.04em;overflow-wrap:anywhere}
+.cma a{text-decoration:none}
 </style>
 </head>
 <body>
@@ -38,19 +50,30 @@ a{color:#e8e4dc}a:hover{color:#ff4a3d}
 <div style="max-width: 860px; margin: 0 auto">
 <p style="margin: 0; font-family: 'Special Elite', 'Courier New', monospace; font-size: clamp(40px, 5vw, 60px); line-height: 1.2; color: #c8261e">Contact</p>
 <h1 style="margin: 6px 0 48px; font-weight: 800; font-size: clamp(26px, 3vw, 36px); letter-spacing: 0.08em">お問い合わせ</h1>
-<div class="rough" style="background-color: rgba(10,11,12,0.7); padding: 36px clamp(20px, 4vw, 48px)">
-<p style="margin: 0; font-family: 'DotGothic16', monospace; font-size: 16px; letter-spacing: 0.14em"><span class="blink" style="color: #ff4a3d">●</span> REC　/　NOW EDITING…</p>
-<p style="margin: 22px 0 0; font-weight: 800; font-size: clamp(24px, 3vw, 34px); line-height: 1.6">このページは、現在 編集中です。</p>
-<p style="margin: 8px 0 0; font-size: 16px; color: #cfcac0">撮影した素材をつなぎ合わせています。公開まで、もうしばらくお待ちください。</p>
-<div style="margin-top: 32px">
-<div class="track"><div class="done"></div><div class="ph"></div></div>
-<div style="margin-top: 10px; display: flex; justify-content: space-between; font-family: 'DotGothic16', monospace; font-size: 13px; letter-spacing: 0.1em; color: #9a958c"><span>00:00:00</span><span>RENDERING</span></div>
+<div class="rough pp" style="background-color: rgba(10,11,12,0.7); padding: 40px clamp(20px, 4vw, 48px)">
+<p>『怖録（おそろく）』および本サイトに関するお問い合わせは、下記のメールアドレスまでお送りください。</p>
+<div class="cmail">
+<p class="cml">お問い合わせ先</p>
+<p class="cma"><a href="mailto:ent.general@i-rori-ent.com">ent.general@i-rori-ent.com</a></p>
 </div>
-<div style="margin-top: 36px; padding-top: 28px; border-top: 1px dashed #3a3940">
-<p style="margin: 0; font-size: 15px; color: #bdb8ae">ページ完成までの間、お問い合わせは下記メールアドレスまでお送りください。</p>
-<p style="margin: 10px 0 0; font-family: 'Special Elite', 'Courier New', monospace; font-size: 22px; letter-spacing: 0.04em"><a href="mailto:ent.general@i-rori-ent.com" target="_blank" rel="noopener">ent.general@i-rori-ent.com</a></p>
-</div>
-<p style="margin: 32px 0 0; font-size: 13px; color: #8a857c">※ 画面に何か映り込んで見えても、それはきっと気のせいです。</p>
+<h2>メールに記載していただきたいこと</h2>
+<ul>
+<li>お名前（ニックネーム可）</li>
+<li>お問い合わせの内容</li>
+<li>不具合に関するお問い合わせの場合は、お使いのPCの環境（OSなど）と、発生した状況</li>
+</ul>
+<h2>不具合のご報告・ご意見について</h2>
+<p>ゲームの不具合のご報告やご意見・ご感想は、<a href="https://steamcommunity.com/app/4752680/discussions/" target="_blank" rel="noopener">Steamのコミュニティ（ディスカッション）</a>でも受け付けています。開発チームが確認し、今後のアップデートの参考にさせていただきます。</p>
+<h2>実況・配信について</h2>
+<p>『怖録』の実況・配信は、事前のご連絡なしで行っていただけます。詳しくは、トップページの「Streaming」をご覧ください。</p>
+<h2>ご注意</h2>
+<ul>
+<li>お問い合わせへの返信には、お時間をいただく場合があります。</li>
+<li>土日祝日・年末年始・夏季休暇期間中にいただいたお問い合わせは、休み明けに順次対応いたします。</li>
+<li>ゲームの攻略方法に関するご質問には、お答えしておりません。</li>
+<li>お問い合わせの内容によっては、お答えできない場合があります。あらかじめご了承ください。</li>
+<li>いただいた個人情報は、<a href="privacy.html">プライバシーポリシー</a>に従って適切に取り扱います。</li>
+</ul>
 </div>
 <p style="margin: 48px 0 0; text-align: center"><a href="index.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 32px; background: #c0261f; color: #ffffff; text-decoration: none; font-weight: 800; font-size: 16px; letter-spacing: 0.12em">トップへ戻る</a></p>
 </div>
