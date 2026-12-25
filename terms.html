@@ -23,14 +23,18 @@ a{color:#e8e4dc}a:hover{color:#ff4a3d}
 .rough{border:7px solid transparent;border-image:url(assets/frame_light.svg) 18 round;background-clip:padding-box}
 .fl{font-size:14px;color:#cfcac0;text-decoration:none;padding:10px 0;display:inline-block}
 .fl:hover{color:#ff4a3d}
-@keyframes blink{0%,49%{opacity:1}50%,100%{opacity:0.15}}
-@keyframes head{0%{left:0%}100%{left:100%}}
-@keyframes fill{0%{width:0%}100%{width:100%}}
-.blink{animation:blink 1.2s steps(1) infinite}
-.track{position:relative;height:14px;background:repeating-linear-gradient(90deg,#1c1c1f 0 22px,#232327 22px 24px);border:1px solid #3a3940}
-.done{position:absolute;left:0;top:0;bottom:0;background:rgba(200,38,30,0.55);animation:fill 9s linear infinite}
-.ph{position:absolute;top:-8px;bottom:-8px;width:2px;background:#ff4a3d;box-shadow:0 0 8px #ff4a3d;animation:head 9s linear infinite}
-@media (prefers-reduced-motion: reduce){.blink,.done,.ph{animation:none}.done{width:38%}.ph{left:38%}}
+.pp{font-size:15px;line-height:2;color:#d8d3ca}
+.pp p{margin:0 0 14px}
+.pp h2{margin:40px 0 12px;padding-left:14px;border-left:3px solid #c8261e;font-size:19px;font-weight:800;letter-spacing:0.06em;color:#e8e4dc;line-height:1.6}
+.pp ul{margin:0 0 14px;padding-left:1.4em}
+.pp li{margin:0 0 6px}
+.pp a{color:#e8e4dc;text-decoration:underline;text-underline-offset:3px}
+.pp a:hover{color:#ff4a3d}
+.pp .ppdate{margin:40px 0 0;text-align:right;font-size:14px;color:#9a958c}
+.cmail{margin:28px 0 8px;padding:24px;border:1px solid #3a3940;background:rgba(200,38,30,0.08);text-align:center}
+.cml{margin:0 0 4px!important;font-size:14px;color:#bdb8ae}
+.cma{margin:0!important;font-family:'Special Elite','Courier New',monospace;font-size:clamp(18px,3vw,24px);letter-spacing:0.04em;overflow-wrap:anywhere}
+.cma a{text-decoration:none}
 </style>
 </head>
 <body>
@@ -46,15 +50,46 @@ a{color:#e8e4dc}a:hover{color:#ff4a3d}
 <div style="max-width: 860px; margin: 0 auto">
 <p style="margin: 0; font-family: 'Special Elite', 'Courier New', monospace; font-size: clamp(40px, 5vw, 60px); line-height: 1.2; color: #c8261e">Terms of Use</p>
 <h1 style="margin: 6px 0 48px; font-weight: 800; font-size: clamp(26px, 3vw, 36px); letter-spacing: 0.08em">サイト利用条件</h1>
-<div class="rough" style="background-color: rgba(10,11,12,0.7); padding: 36px clamp(20px, 4vw, 48px)">
-<p style="margin: 0; font-family: 'DotGothic16', monospace; font-size: 16px; letter-spacing: 0.14em"><span class="blink" style="color: #ff4a3d">●</span> REC　/　NOW EDITING…</p>
-<p style="margin: 22px 0 0; font-weight: 800; font-size: clamp(24px, 3vw, 34px); line-height: 1.6">このページは、現在 編集中です。</p>
-<p style="margin: 8px 0 0; font-size: 16px; color: #cfcac0">撮影した素材をつなぎ合わせています。公開まで、もうしばらくお待ちください。</p>
-<div style="margin-top: 32px">
-<div class="track"><div class="done"></div><div class="ph"></div></div>
-<div style="margin-top: 10px; display: flex; justify-content: space-between; font-family: 'DotGothic16', monospace; font-size: 13px; letter-spacing: 0.1em; color: #9a958c"><span>00:00:00</span><span>RENDERING</span></div>
-</div>
-<p style="margin: 32px 0 0; font-size: 13px; color: #8a857c">※ 画面に何か映り込んで見えても、それはきっと気のせいです。</p>
+<div class="rough pp" style="background-color: rgba(10,11,12,0.7); padding: 40px clamp(20px, 4vw, 48px)">
+<p>本サイト利用条件（以下「本条件」）は、株式会社アイロリ・エンタテインメント（以下「当社」）が運営する、ホラーゲーム『怖録（おそろく）』公式サイト（以下「本サイト」）のご利用について定めるものです。本サイトをご利用いただく前に、本条件をお読みください。</p>
+<h2>1. 適用</h2>
+<p>本サイトをご利用いただいた時点で、本条件に同意いただいたものとみなします。</p>
+<h2>2. 著作権・商標について</h2>
+<p>本サイトに掲載されている文章、画像、映像、音声、ロゴ、プログラムなどの著作権その他の権利は、当社または正当な権利者に帰属します。私的使用など法律で認められる場合を除き、当社の許可なく複製、転載、改変、配布、販売などを行うことはできません。</p>
+<p>ただし、ゲームの実況・配信、および本サイトで配布している配信用素材は、本サイトの「Streaming」に記載のガイドラインの範囲内でご利用いただけます。</p>
+<h2>3. 禁止事項</h2>
+<p>本サイトのご利用にあたり、次の行為を禁止します。</p>
+<ul>
+<li>本サイトの内容を、当社の許可なく複製、転載、改変、販売、または商用利用する行為</li>
+<li>本サイトの内容を利用したAI学習用データの作成、その他ガイドラインに反する利用</li>
+<li>本サイトのサーバーやネットワークに過度な負荷をかける行為、または運営を妨げる行為</li>
+<li>当社または第三者の権利・利益・名誉・信用を侵害する行為</li>
+<li>法令または公序良俗に反する行為</li>
+<li>その他、当社が不適切と判断する行為</li>
+</ul>
+<h2>4. リンクについて</h2>
+<p>本サイトへのリンクは、原則として自由に設定していただけます。ただし、次のようなリンクはお断りします。</p>
+<ul>
+<li>本サイトの内容を、ご自身のサイトの一部であるかのように表示するもの（フレーム内での表示など）</li>
+<li>当社と提携・協力関係にあるかのような誤解を与えるもの</li>
+<li>本サイトや当社の信用・品位を損なうおそれのあるサイトからのリンク</li>
+</ul>
+<p>リンク先のURLは予告なく変更することがあります。トップページ（https://osoroku-game.com/）へのリンクをおすすめします。</p>
+<h2>5. 免責事項</h2>
+<ul>
+<li>当社は、本サイトに掲載する情報の正確性、完全性、有用性について、細心の注意を払っていますが、その内容を保証するものではありません。</li>
+<li>本サイトのご利用、またはご利用できなかったことにより生じた損害について、当社は、当社の故意または重大な過失による場合を除き、責任を負いません。</li>
+<li>本サイトからリンクしている外部サイトの内容について、当社は責任を負いません。</li>
+</ul>
+<h2>6. サイトの変更・中断</h2>
+<p>当社は、予告なく本サイトの内容を変更し、または本サイトの公開を一時的もしくは永続的に中断・終了することがあります。</p>
+<h2>7. 個人情報の取扱い</h2>
+<p>本サイトにおける個人情報の取扱いについては、<a href="privacy.html">プライバシーポリシー</a>をご確認ください。</p>
+<h2>8. 準拠法・管轄裁判所</h2>
+<p>本条件は日本法に基づいて解釈されます。本サイトまたは本条件に関して紛争が生じた場合は、東京地方裁判所を第一審の専属的合意管轄裁判所とします。</p>
+<h2>9. 本条件の改定</h2>
+<p>当社は、必要に応じて本条件を改定することがあります。改定後の内容は、本ページに掲載した時点から効力を生じるものとします。</p>
+<p class="ppdate">2026年12月25日 制定</p>
 </div>
 <p style="margin: 48px 0 0; text-align: center"><a href="index.html" style="display: inline-flex; align-items: center; min-height: 48px; padding: 0 32px; background: #c0261f; color: #ffffff; text-decoration: none; font-weight: 800; font-size: 16px; letter-spacing: 0.12em">トップへ戻る</a></p>
 </div>
